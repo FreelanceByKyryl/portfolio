@@ -168,7 +168,6 @@ html { scroll-behavior: smooth; }
 .work-section, .contact-banner { background: #ebebea; color: var(--ink); --muted: #535357; --line: #bdbdc0; }
 .work-section .text-arrow:hover { background: var(--ink); color: var(--paper); }
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.85rem, 2vw, 1.5rem); }
-.selected-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .project-card {
     display: flex;
     flex-direction: column;
@@ -182,6 +181,7 @@ html { scroll-behavior: smooth; }
 .project-card:hover { border-color: #77777c; background: #222224; }
 .work-section .project-card { background: var(--paper); border-color: transparent; }
 .work-section .project-card:hover { box-shadow: 0 .45rem 1.5rem rgb(0 0 0 / .12); }
+.work-section .project-details { align-items: center; }
 .project-wide { grid-column: 1 / -1; }
 .preview-link, .concept-preview {
     aspect-ratio: 16 / 9;
@@ -214,12 +214,56 @@ a.preview-link:hover .preview-overlay { transform: translateY(-.2rem); }
 .filter-bar { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: 1.5rem; }
 .filter-btn { min-height: 44px; color: inherit; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); padding: .55rem .85rem; font-size: .85rem; transition: background .2s, color .2s; }
 .filter-btn:is(.active, :hover) { background: var(--paper); color: var(--ink); }
-.type-cover { position: absolute; inset: 0; display: grid; place-content: center; gap: .45rem; text-align: center; padding: 1rem; background: #27272b; }
-.type-cover small { font: .75rem/1.5 var(--mono); }
-.type-cover strong { font: italic 400 clamp(1.85rem, 5vw, 4.5rem)/1 Georgia, serif; letter-spacing: -.055em; }
-.preview-tensile .type-cover { background: repeating-linear-gradient(130deg, #242427 0 1px, #171719 1px 18px); }
-.preview-tensile .type-cover strong { font-family: Arial, sans-serif; font-weight: 800; text-transform: uppercase; }
-.preview-flower .type-cover { background: #dededd; color: #171719; }
+.live-cover { aspect-ratio: 1.92; container-type: inline-size; }
+.live-cover iframe {
+    position: absolute;
+    inset: 0;
+    width: 200%;
+    height: 200%;
+    border: 0;
+    transform: scale(.5);
+    transform-origin: top left;
+    pointer-events: none;
+}
+.live-cover-link { position: absolute; inset: 0; }
+.live-cover-link:focus-visible { outline-offset: -4px; }
+.live-cover-link:hover .preview-overlay { transform: translateY(-.2rem); }
+@supports (transform: scale(calc(1px / 1px))) and (width: 1cqw) {
+    .live-cover iframe { width: 1024px; height: 534px; transform: scale(calc(100cqw / 1024px)); }
+}
+
+.hero-project-preview::before,
+.showcase-saas::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0;
+}
+.hero-project-preview::before {
+    background: radial-gradient(ellipse at 50% 88%, rgb(148 203 255 / .35), transparent 49%);
+}
+.showcase-saas::after {
+    background: linear-gradient(110deg, transparent 34%, rgb(228 251 177 / .65) 49%, transparent 64%);
+}
+.cover-in-view .hero-project-preview::before { animation: planet-glow 2.4s ease-out .25s; }
+.cover-in-view .showcase-saas::after { animation: dashboard-light 1.35s var(--ease) .2s; }
+.cover-in-view .showcase-freight img { animation: freight-pan 1.3s var(--ease); }
+@keyframes planet-glow {
+    0% { opacity: 0; transform: scale(.96); }
+    38% { opacity: .8; }
+    100% { opacity: 0; transform: scale(1.1); }
+}
+@keyframes dashboard-light {
+    0% { opacity: 0; transform: translateX(-58%); }
+    28% { opacity: .8; }
+    100% { opacity: 0; transform: translateX(58%); }
+}
+@keyframes freight-pan {
+    from { transform: translateX(-2%) scale(1.06); }
+    to { transform: none; }
+}
 .concept-preview { position: relative; display: grid; place-content: center; background: #262628; }
 .concept-top, .concept-bottom { position: absolute; inset-inline: .8rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem; color: #ccc; font-size: .61rem; }
 .concept-top { top: .65rem; }
@@ -328,6 +372,18 @@ a.preview-link:hover .preview-overlay { transform: translateY(-.2rem); }
 .footer-nav a:hover, .footer-socials a:hover { color: var(--paper); }
 .footer-socials a:hover { background: var(--panel-hover); }
 
+@media (min-width: 1000px) {
+    .hero { padding-top: clamp(2rem, 5svh, 4rem); }
+    .hero-title { font-size: clamp(5rem, 12svh, 8rem); }
+    .hero-feature {
+        width: min(100%, clamp(36rem, 100svh - 6.5rem, 58rem));
+        margin-top: clamp(1.6rem, 3.2svh, 3rem);
+    }
+    .work-section .project-grid { gap: clamp(1.5rem, 3vw, 2.5rem); }
+    .work-section .project-card { padding: .75rem; }
+    .work-section .project-details { padding: 1.1rem .7rem .6rem; }
+}
+
 @media (max-width: 830px) {
     .nav-inner { min-height: 62px; flex-wrap: wrap; }
     .site-nav {
@@ -356,7 +412,6 @@ a.preview-link:hover .preview-overlay { transform: translateY(-.2rem); }
     .has-menu-js .site-nav.open a:nth-child(3) { animation-delay: .05s; }
     .has-menu-js .site-nav.open a:nth-child(4) { animation-delay: .075s; }
     .has-menu-js .site-nav.open a:nth-child(5) { animation-delay: .1s; }
-    .selected-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @keyframes menu-in { from { opacity: 0; transform: translateY(-.5rem) scale(.98); } to { opacity: 1; transform: none; } }
 @media (max-width: 640px) {
@@ -366,7 +421,7 @@ a.preview-link:hover .preview-overlay { transform: translateY(-.2rem); }
     .hero-feature { margin-top: 1.7rem; }
     .button-group { gap: .5rem; }
     .btn { padding-inline: .9rem; }
-    .project-grid, .selected-grid, .about-preview-grid, .about-story, .about-approach, .contact-layout { grid-template-columns: minmax(0, 1fr); }
+    .project-grid, .about-preview-grid, .about-story, .about-approach, .contact-layout { grid-template-columns: minmax(0, 1fr); }
     .section-heading, .banner-bottom { align-items: start; flex-wrap: wrap; }
     .section-heading { align-items: center; gap: .65rem; }
     .section-heading .display-title { font-size: clamp(2.1rem, 7vw, 2.85rem); }

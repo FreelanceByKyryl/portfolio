@@ -90,12 +90,15 @@ const reveal = "IntersectionObserver" in window && canAnimate
             if (!entry.isIntersecting) continue;
 
             observer.unobserve(entry.target);
-            animateEntry(entry.target, 20);
+            if (entry.target.hasAttribute("data-cover-motion") && !motionPreference.matches) {
+                entry.target.classList.add("cover-in-view");
+            }
+            if (!entry.target.classList.contains("hero-feature")) animateEntry(entry.target, 20);
         }
     }, { threshold: 0.1 })
     : null;
 
-document.querySelectorAll("[data-reveal], .project-card, .service-catalog-item, .section-heading")
+document.querySelectorAll("[data-reveal], [data-cover-motion], .project-card, .service-catalog-item, .section-heading")
     .forEach(element => reveal?.observe(element));
 
 filterButtons.forEach(button => {
