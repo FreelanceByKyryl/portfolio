@@ -151,3 +151,26 @@ if (copyEmailButton) {
         }
     });
 }
+
+if ("IntersectionObserver" in window &&
+    !window.matchMedia("(prefers-reduced-motion: reduce)").matches &&
+    typeof Element.prototype.animate === "function") {
+    const reveal = new IntersectionObserver((entries, observer) => {
+        for (const entry of entries) {
+            if (!entry.isIntersecting) continue;
+
+            entry.target.animate([
+                { opacity: 0.4, transform: "translateY(16px)" },
+                { opacity: 1, transform: "translateY(0)" }
+            ], {
+                duration: 520,
+                easing: "cubic-bezier(.22,.61,.36,1)"
+            });
+
+            observer.unobserve(entry.target);
+        }
+    }, { threshold: 0.14 });
+
+    document.querySelectorAll(".project-card, .service-catalog-item, .section-heading")
+        .forEach(element => reveal.observe(element));
+}

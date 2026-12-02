@@ -1,16 +1,12 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#08090c">
+    <meta name="theme-color" content="#111111">
     <meta name="description" content="MyPortfolio by Kirill. Creative websites, interactive 3D experiences, C#/.NET applications and AI-powered Telegram bots.">
     <title>MyPortfolio — Creative Development by Kirill</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
@@ -19,10 +15,10 @@
 <body>
     <header class="site-header">
         <div class="nav-inner">
-            <a href="index.html" class="logo">MYPORTFOLIO<span>✳</span></a>
+            <a href="index.html" class="logo">Kirill<span>.</span></a>
 
             <nav class="site-nav" id="siteNav" aria-label="Main navigation">
-                <a href="index.html" class="active">Home</a>
+                <a href="index.html" class="active" aria-current="page">Home</a>
                 <a href="projects.html">Projects</a>
                 <a href="about.html">About</a>
                 <a href="services.html">Services</a>
@@ -38,135 +34,64 @@
         </div>
     </header>
 
-    <main>
-        <section class="hero">
-            <div class="hero-grid-lines"></div>
-
-            <div class="site-container hero-shell">
-                <div class="hero-content">
-                    <div class="hero-eyebrow">
-                        <span class="status-light"></span>
-                        INDEPENDENT CREATIVE DEVELOPER
-                    </div>
-
-                    <h1 class="hero-title">
-                        HI, I'M<br>
-                        <span>KIRILL.</span>
-                    </h1>
-
-                    <h2 class="hero-subtitle">
-                        I BUILD THINGS<br>
-                        <em>THAT STAND OUT.</em>
-                    </h2>
-
-                    <p class="hero-description">
-                        Developer & digital creator building modern business
-                        websites, interactive 3D experiences, AI-powered
-                        Telegram bots and C#/.NET applications.
-                    </p>
-
-                    <div class="button-group">
-                        <a href="projects.html" class="btn btn-white">EXPLORE PROJECTS <span>↗</span></a>
-                        <a href="contact.html" class="btn btn-ghost">START A PROJECT <span>↗</span></a>
-                    </div>
-
-                    <div class="hero-meta">
-                        <span><b>01 /</b> WEB DEVELOPMENT</span>
-                        <span><b>02 /</b> INTERACTIVE DESIGN</span>
-                        <span><b>03 /</b> C# & AI</span>
-                    </div>
-                </div>
-
-                <div class="hero-feature">
-                    <div class="feature-browser">
-                        <div class="browser-bar">
-                            <div class="browser-dots"><i></i><i></i><i></i></div>
-                            <span>FEATURED WEBSITE / SPACEEDU</span>
-                            <span class="browser-corner">↗</span>
-                        </div>
-
-                        <a class="hero-project-preview" href="https://space-eduu.netlify.app" target="_blank" rel="noopener noreferrer" aria-label="Visit SpaceEdu website">
-                            <img src="images/projects/spaceedu.png" alt="SpaceEdu website showing Earth against a star-filled sky" width="1280" height="664" fetchpriority="high" decoding="async">
-                        </a>
-                    </div>
-
-                    <div class="feature-bottom">
-                        <div>
-                            <span>01 — FEATURED PROJECT</span>
-                            <h3>Worlds worth discovering.</h3>
-                        </div>
-                        <a href="https://space-eduu.netlify.app" target="_blank" rel="noopener noreferrer" class="round-arrow" aria-label="Explore SpaceEdu">↗</a>
-                    </div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <main id="main">
+        <section class="hero site-container">
+            <div class="hero-content">
+                <p class="eyebrow">Independent design &amp; development</p>
+                <h1 class="hero-title"><span>Websites</span><em>with character.</em></h1>
+                <p class="hero-description">I’m Kirill, a developer in Sofia. I design and build websites, interactive 3D experiences and custom software.</p>
+                <div class="button-group">
+                    <a href="#work" class="btn btn-white">See my work <span aria-hidden="true">↓</span></a>
+                    <a href="contact.html" class="btn btn-ghost">Start a project <span aria-hidden="true">↗</span></a>
                 </div>
             </div>
 
-            <div class="site-container hero-bottom-line">
-                <span>SOFIA, BULGARIA / AVAILABLE FOR PROJECTS</span>
-                <span>SCROLL TO DISCOVER ↓</span>
-            </div>
+            <figure class="hero-feature">
+                <a class="hero-project-preview" href="projects.html#spaceedu" aria-label="Explore the SpaceEdu project">
+                    <img src="images/projects/spaceedu.png" alt="SpaceEdu’s interactive Earth visualisation" width="1280" height="664" fetchpriority="high">
+                    <span class="feature-arrow" aria-hidden="true">↗</span>
+                </a>
+                <figcaption class="feature-bottom"><strong>SpaceEdu</strong><span>Interactive educational website</span></figcaption>
+            </figure>
         </section>
 
-        <div class="marquee" aria-hidden="true">
-            <div class="marquee-track">
-                <span>DESIGN THAT MOVES ✳ CODE THAT WORKS ✳ WEB EXPERIENCES ✳ DIGITAL CREATIVITY ✳</span>
-                <span>DESIGN THAT MOVES ✳ CODE THAT WORKS ✳ WEB EXPERIENCES ✳ DIGITAL CREATIVITY ✳</span>
-            </div>
-        </div>
-
-        <section class="section site-container">
-            <div class="section-heading">
-                <div>
-                    <p class="eyebrow">01 / SELECTED WORK</p>
-                    <h2 class="display-title">PROJECTS<span class="dimmed">.</span></h2>
+        <section class="work-section" id="work">
+            <div class="section site-container">
+                <div class="section-heading">
+                    <div><h2 class="display-title">Selected work<span class="dimmed">.</span></h2></div>
+                    <a href="projects.html" class="text-arrow">All projects ↗</a>
                 </div>
-                <a href="projects.html" class="text-arrow">VIEW ALL PROJECTS ↗</a>
-            </div>
-
-            <div class="project-grid">
-                <article class="project-card project-wide">
-                    <a class="preview-link preview-tensile" href="https://tensilefitness.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open TENSILE">
-                        <div class="live-preview">
-                            <iframe src="https://tensilefitness.netlify.app" loading="lazy" tabindex="-1" title="TENSILE website preview" scrolling="no"></iframe>
-                        </div>
-                        <div class="preview-overlay"><span>01 / INTERACTIVE 3D</span><span>VIEW LIVE ↗</span></div>
-                    </a>
-                    <div class="project-details">
-                        <div><span class="project-tag">3D / WEB DESIGN / FITNESS</span><h3>TENSILE</h3><p>An immersive fitness experience built around striking 3D visuals, interactive elements and bold motion.</p></div>
-                        <a href="https://tensilefitness.netlify.app/" target="_blank" rel="noopener noreferrer" class="round-arrow" aria-label="Visit TENSILE">↗</a>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <a class="preview-link preview-flower" href="https://interactiveflowershop.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open flower shop">
-                        <div class="live-preview"><iframe src="https://interactiveflowershop.netlify.app" loading="lazy" tabindex="-1" title="Flower Studio website preview" scrolling="no"></iframe></div>
-                        <div class="preview-overlay"><span>02 / FLORAL CONCEPT</span><span>VIEW LIVE ↗</span></div>
-                    </a>
-                    <div class="project-details">
-                        <div><span class="project-tag">BUSINESS / CREATIVE WEBSITE</span><h3>FLOWER STUDIO</h3><p>An English-language florist concept with a draggable bouquet carousel, expressive photo layouts and dedicated collection pages.</p></div>
-                        <a href="https://interactiveflowershop.netlify.app/" target="_blank" rel="noopener noreferrer" class="round-arrow" aria-label="Visit flower shop">↗</a>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <a class="preview-link preview-coffee" href="https://coffeesitedemo.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open coffee shop">
-                        <div class="live-preview">
-                            <iframe src="https://coffeesitedemo.netlify.app" loading="lazy" tabindex="-1" title="Coffee shop website preview" scrolling="no"></iframe>
-                        </div>
-                        <div class="preview-overlay"><span>03 / COFFEE CONCEPT</span><span>VIEW LIVE ↗</span></div>
-                    </a>
-                    <div class="project-details">
-                        <div><span class="project-tag">BUSINESS / RESPONSIVE DESIGN</span><h3>COFFEE STUDIO</h3><p>A coffee shop experience combining warm visual design, clear navigation and thoughtful layout.</p></div>
-                        <a href="https://coffeesitedemo.netlify.app/" target="_blank" rel="noopener noreferrer" class="round-arrow" aria-label="Visit coffee shop">↗</a>
-                    </div>
-                </article>
+                <div class="project-grid">
+                    <article class="project-card project-wide">
+                        <a class="preview-link project-cover" href="projects.html#fernhollow" aria-label="Explore Fernhollow">
+                            <img src="images/projects/fernhollow.png" alt="Fernhollow’s flower studio website" width="1919" height="996" loading="lazy" decoding="async">
+                            <span class="feature-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <div class="project-details"><div><p class="project-tag">Florist website concept</p><h3>Fernhollow</h3></div></div>
+                    </article>
+                    <article class="project-card">
+                        <a class="preview-link project-cover" href="projects.html#kv-freight" aria-label="Explore KV Freight Group">
+                            <img src="images/projects/kv-freight.png" alt="KV Freight Group website" loading="lazy" decoding="async">
+                            <span class="feature-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <div class="project-details"><div><p class="project-tag">Logistics website</p><h3>KV Freight Group</h3></div></div>
+                    </article>
+                    <article class="project-card">
+                        <a class="preview-link project-cover" href="projects.html#nexloop" aria-label="Explore NEXLOOP">
+                            <img src="images/projects/nexloop.png" alt="NEXLOOP product landing page" loading="lazy" decoding="async">
+                            <span class="feature-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <div class="project-details"><div><p class="project-tag">Software landing page</p><h3>NEXLOOP</h3></div></div>
+                    </article>
+                </div>
             </div>
         </section>
 
         <section class="section about-preview">
             <div class="site-container about-preview-grid">
                 <div>
-                    <p class="eyebrow">02 / WHO'S BEHIND THE CODE</p>
-                    <h2 class="display-title">MORE THAN<br><span class="dimmed">JUST CODE.</span></h2>
+                    <h2 class="display-title">About me<span class="dimmed">.</span></h2>
                 </div>
                 <div class="about-preview-text">
                     <p class="big-paragraph">I'm Kirill, a developer who enjoys turning ideas into <span>real digital experiences.</span></p>
@@ -187,7 +112,7 @@
 
         <section class="section site-container">
             <div class="section-heading">
-                <div><p class="eyebrow">03 / WHAT I CAN BUILD</p><h2 class="display-title">SERVICES<span class="dimmed">.</span></h2></div>
+                <div><h2 class="display-title">Services<span class="dimmed">.</span></h2></div>
                 <a href="services.html" class="text-arrow">ALL SERVICES ↗</a>
             </div>
 
@@ -201,8 +126,7 @@
 
         <section class="contact-banner">
             <div class="site-container">
-                <p class="eyebrow">04 / HAVE A PROJECT IN MIND?</p>
-                <h2>LET'S MAKE<br><span>IT HAPPEN.</span></h2>
+                <h2>Have a project<br><span>in mind?</span></h2>
                 <div class="banner-bottom">
                     <p>From a simple business website to a unique interactive experience. Tell me what you're planning.</p>
                     <a href="contact.html" class="btn btn-dark">START A PROJECT <span>↗</span></a>
@@ -213,7 +137,7 @@
 
     <footer class="site-footer">
         <div class="site-container footer-inner">
-            <div><a href="index.html" class="logo">MYPORTFOLIO<span>✳</span></a><p>Creative development by Kirill.</p></div>
+            <div><a href="index.html" class="logo">Kirill<span>.</span></a><p>Creative development by Kirill.</p></div>
             <div class="footer-nav">
                 <a href="projects.html">Projects</a>
                 <a href="about.html">About</a>

@@ -1,24 +1,20 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#08090c">
+    <meta name="theme-color" content="#111111">
     <title>Projects — MyPortfolio</title>
     <meta name="description" content="Websites, creative development, C#/.NET projects and AI applications by Kirill.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
     <header class="site-header">
         <div class="nav-inner">
-            <a href="index.html" class="logo">MYPORTFOLIO<span>✳</span></a>
+            <a href="index.html" class="logo">Kirill<span>.</span></a>
             <nav class="site-nav" id="siteNav" aria-label="Main navigation">
-                <a href="index.html">Home</a><a href="projects.html" class="active">Projects</a><a href="about.html">About</a><a href="services.html">Services</a><a href="contact.html">Contact</a>
+                <a href="index.html">Home</a><a href="projects.html" class="active" aria-current="page">Projects</a><a href="about.html">About</a><a href="services.html">Services</a><a href="contact.html">Contact</a>
             </nav>
             <div class="nav-actions">
                 <a href="https://www.fiverr.com/sellers/itprogkk" class="nav-hire" target="_blank" rel="noopener noreferrer">Fiverr <span>↗</span></a>
@@ -27,13 +23,14 @@
         </div>
     </header>
 
-    <main>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <main id="main">
         <section class="page-hero site-container">
-            <p class="eyebrow">01 / SELECTED PROJECTS</p>
+            <p class="eyebrow">SELECTED PROJECTS</p>
             <h1 class="page-title">THE WORK<span class="dimmed">.</span></h1>
             <div class="page-intro">
                 <p>Web experiences, creative concepts and personal software projects. Different ideas, one goal: turning code into something useful and memorable.</p>
-                <span>PROJECT ARCHIVE / 2026</span>
+
             </div>
         </section>
 
@@ -48,8 +45,8 @@
             <div class="project-grid">
                 <article class="project-card project-wide" data-category="web" id="tensile">
                     <a class="preview-link preview-tensile" href="https://tensilefitness.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open TENSILE">
-                        <div class="live-preview"><iframe src="https://tensilefitness.netlify.app" loading="lazy" tabindex="-1" title="TENSILE live website preview" scrolling="no"></iframe></div>
-                        <div class="preview-overlay"><span>01 / LIVE WEBSITE</span><span>EXPLORE ↗</span></div>
+                        <div class="type-cover" aria-hidden="true"><small>Fitness website</small><strong>Tensile</strong></div>
+                        <div class="preview-overlay"><span>EXPLORE ↗</span></div>
                     </a>
                     <div class="project-details">
                         <div><span class="project-tag">HTML / CSS / JAVASCRIPT / THREE.JS</span><h3>TENSILE FITNESS</h3><p>An interactive gym website concept with a 3D hero scene, classes, schedule, coaches, plans and animated page transitions.</p><a class="project-extra-link" href="https://tensilefitness.netlify.app/" target="_blank" rel="noopener noreferrer">VISIT WEBSITE ↗</a></div>
@@ -59,8 +56,8 @@
 
                 <article class="project-card" data-category="web" id="flowers">
                     <a class="preview-link preview-flower" href="https://interactiveflowershop.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Flower Studio">
-                        <div class="live-preview"><iframe src="https://interactiveflowershop.netlify.app" loading="lazy" tabindex="-1" title="Flower Studio live website preview" scrolling="no"></iframe></div>
-                        <div class="preview-overlay"><span>02 / LIVE WEBSITE</span><span>EXPLORE ↗</span></div>
+                        <div class="type-cover" aria-hidden="true"><small>Florist website</small><strong>Flower Studio</strong></div>
+                        <div class="preview-overlay"><span>EXPLORE ↗</span></div>
                     </a>
                     <div class="project-details">
                         <div><span class="project-tag">HTML / CSS / JAVASCRIPT / MULTI-PAGE</span><h3>FLOWER STUDIO</h3><p>An English-language florist website with a draggable bouquet carousel, animated photo mosaic and dedicated pages for bouquets, occasions, the studio story, gallery and visiting the shop.</p><a class="project-extra-link" href="https://interactiveflowershop.netlify.app/" target="_blank" rel="noopener noreferrer">VISIT WEBSITE ↗</a></div>
@@ -71,7 +68,7 @@
                 <article class="project-card" data-category="web" id="flower-boutique">
                     <a class="preview-link project-cover screenshot-cover" href="https://flowersitedemo.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit Flower Boutique website">
                         <img src="images/projects/flower-boutique.png" alt="Flower Boutique Bulgarian website screenshot" width="1919" height="989" loading="lazy" decoding="async">
-                        <div class="preview-overlay"><span>03 / BULGARIAN FLORIST</span><span>VIEW LIVE ↗</span></div>
+                        <div class="preview-overlay"><span>VIEW LIVE ↗</span></div>
                     </a>
                     <div class="project-details">
                         <div><span class="project-tag">HTML / CSS / JAVASCRIPT / LANDING PAGE</span><h3>FLOWER BOUTIQUE</h3><p>A Bulgarian-language florist concept with a soft cream-and-green palette, an arched bouquet hero, flower collections and occasion sections. A separate design from the English Flower Studio website.</p><a class="project-extra-link" href="https://flowersitedemo.netlify.app/" target="_blank" rel="noopener noreferrer">VISIT WEBSITE ↗</a></div>
@@ -81,8 +78,8 @@
 
                 <article class="project-card" data-category="web" id="coffee">
                     <a class="preview-link preview-coffee" href="https://coffeesitedemo.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Coffee Studio">
-                        <div class="live-preview"><iframe src="https://coffeesitedemo.netlify.app" loading="lazy" tabindex="-1" title="Coffee Studio live website preview" scrolling="no"></iframe></div>
-                        <div class="preview-overlay"><span>04 / LIVE WEBSITE</span><span>EXPLORE ↗</span></div>
+                        <div class="type-cover" aria-hidden="true"><small>Café website</small><strong>Coffee Studio</strong></div>
+                        <div class="preview-overlay"><span>EXPLORE ↗</span></div>
                     </a>
                     <div class="project-details">
                         <div><span class="project-tag">HTML / CSS / JAVASCRIPT / MULTI-PAGE</span><h3>COFFEE STUDIO</h3><p>A modern café website with warm colours, menu presentation, photo sections and mobile-friendly layout.</p><a class="project-extra-link" href="https://coffeesitedemo.netlify.app/" target="_blank" rel="noopener noreferrer">VISIT WEBSITE ↗</a></div>
@@ -92,8 +89,8 @@
 
                 <article class="project-card" data-category="web" id="coffee-3d">
                     <a class="preview-link preview-coffee" href="https://coffee3danimationsite.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Coffee 3D">
-                        <div class="live-preview"><iframe src="https://coffee3danimationsite.netlify.app/" loading="lazy" tabindex="-1" title="Coffee 3D homepage preview" scrolling="no"></iframe></div>
-                        <div class="preview-overlay"><span>LIVE WEBSITE</span><span>EXPLORE ↗</span></div>
+                        <div class="type-cover" aria-hidden="true"><small>Interactive website</small><strong>Coffee 3D</strong></div>
+                        <div class="preview-overlay"><span>EXPLORE ↗</span></div>
                     </a>
                     <div class="project-details">
                         <div><span class="project-tag">WEBSITE / 3D ANIMATION</span><h3>COFFEE 3D</h3><p>A coffee-themed website featuring 3D animation on its homepage.</p><a class="project-extra-link" href="https://coffee3danimationsite.netlify.app/" target="_blank" rel="noopener noreferrer">VISIT WEBSITE ↗</a></div>
@@ -104,7 +101,7 @@
                 <article class="project-card" data-category="web" id="spaceedu">
                     <a class="preview-link project-cover screenshot-cover" href="https://space-eduu.netlify.app" target="_blank" rel="noopener noreferrer" aria-label="Visit SpaceEdu website">
                         <img src="images/projects/spaceedu.png" alt="SpaceEdu website screenshot" width="1280" height="664" loading="lazy" decoding="async">
-                        <div class="preview-overlay"><span>05 / WEBSITE CONCEPT</span><span>VIEW LIVE ↗</span></div>
+                        <div class="preview-overlay"><span>VIEW LIVE ↗</span></div>
                     </a>
                     <div class="project-details">
                         <div><span class="project-tag">HTML / CSS / JAVASCRIPT / CANVAS</span><h3>SPACEEDU</h3><p>A cinematic space education concept with Earth, Venus and Mars switching, an interactive orbital simulation, planet comparisons and a knowledge quiz.</p><a class="project-extra-link" href="https://space-eduu.netlify.app" target="_blank" rel="noopener noreferrer">VISIT WEBSITE ↗</a></div>
@@ -115,7 +112,7 @@
                 <article class="project-card" data-category="web" id="kv-freight">
                     <a class="preview-link project-cover screenshot-cover" href="https://kv-freight.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit KV Freight Group website">
                         <img src="images/projects/kv-freight.png" alt="KV Freight Group website screenshot" width="1280" height="660" loading="lazy" decoding="async">
-                        <div class="preview-overlay"><span>06 / WEBSITE CONCEPT</span><span>VIEW LIVE ↗</span></div>
+                        <div class="preview-overlay"><span>VIEW LIVE ↗</span></div>
                     </a>
                     <div class="project-details">
                         <div><span class="project-tag">HTML / CSS / JAVASCRIPT / MULTI-PAGE</span><h3>KV FREIGHT GROUP</h3><p>A freight and logistics website concept covering road, air, ocean and project cargo services, with scroll-driven storytelling and a shipment-tracking demo.</p><a class="project-extra-link" href="https://kv-freight.netlify.app/" target="_blank" rel="noopener noreferrer">VISIT WEBSITE ↗</a></div>
@@ -126,7 +123,7 @@
                 <article class="project-card" data-category="web" id="nexloop">
                     <a class="preview-link project-cover screenshot-cover" href="https://github.com/FreelanceByKyryl/assasproject" target="_blank" rel="noopener noreferrer" aria-label="View NEXLOOP source code">
                         <img src="images/projects/nexloop.png" alt="NEXLOOP website screenshot" width="1280" height="665" loading="lazy" decoding="async">
-                        <div class="preview-overlay"><span>07 / WEBSITE CONCEPT</span><span>VIEW SOURCE ↗</span></div>
+                        <div class="preview-overlay"><span>VIEW SOURCE ↗</span></div>
                     </a>
                     <div class="project-details">
                         <div><span class="project-tag">HTML / CSS / JAVASCRIPT / UI ANIMATION</span><h3>NEXLOOP</h3><p>A productivity SaaS landing page concept with a dashboard-style product preview, interactive interface details, feature sections and clear pricing.</p><a class="project-extra-link" href="https://github.com/FreelanceByKyryl/assasproject" target="_blank" rel="noopener noreferrer">VIEW SOURCE CODE ↗</a></div>
@@ -137,7 +134,7 @@
                 <article class="project-card" data-category="web" id="grooming">
                     <a class="preview-link project-cover screenshot-cover" href="https://groomingstudio23.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit Grooming Studio 23 website">
                         <img src="images/projects/grooming.png" alt="Grooming Studio 23 website screenshot" width="1919" height="993" loading="lazy" decoding="async">
-                        <div class="preview-overlay"><span>08 / WEBSITE CONCEPT</span><span>VIEW LIVE ↗</span></div>
+                        <div class="preview-overlay"><span>VIEW LIVE ↗</span></div>
                     </a>
                     <div class="project-details">
                         <div><span class="project-tag">HTML / CSS / JAVASCRIPT / MULTI-PAGE</span><h3>GROOMING STUDIO 23</h3><p>A playful Bulgarian pet-grooming website concept with service pages, a filterable gallery and a booking-message helper for preparing and copying an appointment inquiry.</p><a class="project-extra-link" href="https://groomingstudio23.netlify.app/" target="_blank" rel="noopener noreferrer">VISIT WEBSITE ↗</a></div>
@@ -148,7 +145,7 @@
                 <article class="project-card" data-category="web" id="alibaba">
                     <a class="preview-link project-cover screenshot-cover" href="https://alibabaservices.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit Ali Baba Auto Service website">
                         <img src="images/projects/alibaba.png" alt="Ali Baba Auto Service website screenshot" width="1918" height="993" loading="lazy" decoding="async">
-                        <div class="preview-overlay"><span>09 / WEBSITE CONCEPT</span><span>VIEW LIVE ↗</span></div>
+                        <div class="preview-overlay"><span>VIEW LIVE ↗</span></div>
                     </a>
                     <div class="project-details">
                         <div><span class="project-tag">HTML / CSS / JAVASCRIPT / INTERACTIVE UI</span><h3>ALI BABA AUTO SERVICE</h3><p>A Bulgarian automotive service website concept for Varna, combining an interactive vehicle presentation, tyre-service information and clear contact details.</p><a class="project-extra-link" href="https://alibabaservices.netlify.app/" target="_blank" rel="noopener noreferrer">VISIT WEBSITE ↗</a></div>
@@ -159,7 +156,7 @@
                 <article class="project-card" data-category="web" id="fernhollow">
                     <div class="preview-link project-cover screenshot-cover">
                         <img src="images/projects/fernhollow.png" alt="Fernhollow website screenshot" width="1919" height="996" loading="lazy" decoding="async">
-                        <div class="preview-overlay"><span>10 / FLORAL WEBSITE</span><span>VISUAL CONCEPT</span></div>
+                        <div class="preview-overlay"><span>VISUAL CONCEPT</span></div>
                     </div>
                     <div class="project-details">
                         <div><span class="project-tag">FLOWER STUDIO / CREATIVE WEB DESIGN</span><h3>FERNHOLLOW</h3><p>A flower-studio website concept with a dark floral landscape, bold editorial typography and a nature-inspired visual identity. A distinctive presentation for the collection, studio story and field notes.</p></div>
@@ -169,7 +166,7 @@
                 <article class="project-card" data-category="web" id="developer-portfolio">
                     <a class="preview-link project-cover" href="https://myportfoliositebykirill.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit Developer Portfolio website">
                         <img src="images/projects/developer-portfolio.svg" alt="Illustrated project cover for Developer Portfolio" width="800" height="420" loading="lazy" decoding="async">
-                        <div class="preview-overlay"><span>11 / WEBSITE CONCEPT</span><span>VIEW LIVE ↗</span></div>
+                        <div class="preview-overlay"><span>VIEW LIVE ↗</span></div>
                     </a>
                     <div class="project-details">
                         <div><span class="project-tag">HTML / CSS / JAVASCRIPT / MULTI-PAGE</span><h3>DEVELOPER PORTFOLIO</h3><p>An alternate personal portfolio with a neon visual identity, project search and category filters, plus dedicated about, services and contact pages.</p><a class="project-extra-link" href="https://myportfoliositebykirill.netlify.app/" target="_blank" rel="noopener noreferrer">VISIT WEBSITE ↗</a></div>
@@ -229,7 +226,7 @@
                 <article class="project-card" data-category="web" id="discord">
                     <a class="preview-link project-cover screenshot-cover" href="https://github.com/MuscuLopnul/Bio---Discord" target="_blank" rel="noopener noreferrer" aria-label="View Discord Bio source code">
                         <img src="images/projects/discord.png" alt="Discord Bio website screenshot" width="1919" height="994" loading="lazy" decoding="async">
-                        <div class="preview-overlay"><span>PERSONAL WEBSITE</span><span>VIEW SOURCE ↗</span></div>
+                        <div class="preview-overlay"><span>VIEW SOURCE ↗</span></div>
                     </a>
                     <div class="project-details">
                         <div><span class="project-tag">FRONTEND / PERSONAL DESIGN</span><h3>DISCORD BIO</h3><p>A custom personal profile website inspired by social bios, using personalised layout and visual effects.</p><a class="project-extra-link" href="https://github.com/MuscuLopnul/Bio---Discord" target="_blank" rel="noopener noreferrer">VIEW SOURCE CODE ↗</a></div>
@@ -248,7 +245,7 @@
     </main>
 
     <footer class="site-footer"><div class="site-container footer-inner">
-        <div><a href="index.html" class="logo">MYPORTFOLIO<span>✳</span></a><p>Creative development by Kirill.</p></div>
+        <div><a href="index.html" class="logo">Kirill<span>.</span></a><p>Creative development by Kirill.</p></div>
         <div class="footer-nav">
             <a href="about.html">About</a><a href="services.html">Services</a><a href="contact.html">Contact</a>
             <a href="https://www.fiverr.com/sellers/itprogkk" target="_blank" rel="noopener noreferrer">Fiverr ↗</a>
