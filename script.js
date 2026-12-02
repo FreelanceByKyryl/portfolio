@@ -200,7 +200,7 @@ if (contactForm) {
             "Project details:",
             message,
             "",
-            "Sent from MyPortfolio contact page."
+            "Sent from the PortfolioByKirill contact page."
         ].join("\n");
 
         const mailto = "mailto:itjobfreelancer1@gmail.com" +
