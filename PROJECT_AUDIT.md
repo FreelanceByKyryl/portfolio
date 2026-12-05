@@ -20,7 +20,7 @@ bouquet carousel, and the Bulgarian Flower Boutique with an arched bouquet hero.
 | SpaceEdu | [spaceplanet](https://github.com/FreelanceByKyryl/spaceplanet) | HTML, CSS, JavaScript, Canvas; planet switching, orbital simulation, comparison and quiz |
 | KV Freight Group | [kv-freight](https://github.com/FreelanceByKyryl/kv-freight) | HTML, CSS, JavaScript; multiple logistics pages, scroll motion and tracking demo |
 | Flower Boutique | [demoversionOfUTOPIAFLOWERS](https://github.com/FreelanceByKyryl/demoversionOfUTOPIAFLOWERS) | HTML, CSS, JavaScript; Bulgarian florist landing page, arched bouquet hero, flower collections and occasions |
-| NEXLOOP | [assasproject](https://github.com/FreelanceByKyryl/assasproject) | HTML, CSS, JavaScript; SaaS landing page, dashboard-style preview and pricing |
+| NEXLOOP | [assasproject](https://assasproject.netlify.app/) | HTML, CSS, JavaScript; SaaS landing page, dashboard-style preview and pricing |
 | Grooming Studio 23 | [grooming](https://github.com/FreelanceByKyryl/grooming) | HTML, CSS, JavaScript; services, filterable gallery and copyable booking inquiry |
 | Ali Baba Auto Service | [alibabacars](https://github.com/FreelanceByKyryl/alibabacars) | HTML, CSS, JavaScript; Bulgarian automotive site for Varna with interactive vehicle presentation |
 | Fernhollow | Owner-supplied screenshot in `photos.zip`; no source URL verified | Flower-studio visual concept; description is limited to the supplied screenshot, with no unverified technology claims |
