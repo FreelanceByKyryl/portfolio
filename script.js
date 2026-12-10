@@ -9,7 +9,7 @@ function animateEntry(element, distance, delay = 0) {
 
     entryAnimations.get(element)?.cancel();
     const animation = element.animate([
-        { opacity: 0.3, transform: `translateY(${distance}px)` },
+        { opacity: 0, transform: `translateY(${distance}px)` },
         { opacity: 1, transform: "translateY(0)" }
     ], {
         duration: 540,
@@ -31,6 +31,20 @@ motionPreference.addEventListener?.("change", () => {
     }
 });
 
+const LANG = document.documentElement.lang;
+const I18N = {
+    en: { open: "Open navigation", close: "Close navigation", fill: "Please complete all required fields.", subject: "Project Inquiry - ", name: "Name", email: "Email", type: "Project type", details: "Project details", sent: "Sent from Kirill’s website.", mail: "Your email app should open. Please review and send the prepared message. If nothing opens, use the email address on this page.", copied: "Email address copied!", copyFail: "Copy this address: " },
+    uk: { open: "Відкрити меню", close: "Закрити меню", fill: "Будь ласка, заповніть усі обов’язкові поля.", subject: "Запит на проєкт - ", name: "Ім’я", email: "Пошта", type: "Тип проєкту", details: "Деталі проєкту", sent: "Надіслано з сайту Kirill.", mail: "Має відкритися ваша поштова програма. Перегляньте підготовлене повідомлення й надішліть його. Якщо нічого не відкрилось, скористайтеся адресою зі сторінки.", copied: "Адресу скопійовано!", copyFail: "Скопіюйте адресу: " },
+    ru: { open: "Открыть меню", close: "Закрыть меню", fill: "Пожалуйста, заполните все обязательные поля.", subject: "Запрос на проект - ", name: "Имя", email: "Почта", type: "Тип проекта", details: "Детали проекта", sent: "Отправлено с сайта Kirill.", mail: "Должна открыться ваша почтовая программа. Проверьте подготовленное сообщение и отправьте его. Если ничего не открылось, воспользуйтесь адресом на странице.", copied: "Адрес скопирован!", copyFail: "Скопируйте адрес: " }
+};
+const T = I18N[LANG] || I18N.en;
+
+document.querySelectorAll(".lang-switch a[data-lang]").forEach(link => {
+    link.addEventListener("click", () => {
+        try { localStorage.setItem("lang", link.dataset.lang); } catch { /* storage unavailable */ }
+    });
+});
+
 const menuToggle = document.querySelector(".menu-toggle");
 const siteNav = document.getElementById("siteNav");
 
@@ -41,7 +55,7 @@ if (menuToggle && siteNav) {
         siteNav.classList.toggle("open", isOpen);
         menuToggle.classList.toggle("active", isOpen);
         menuToggle.setAttribute("aria-expanded", String(isOpen));
-        menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+        menuToggle.setAttribute("aria-label", isOpen ? T.close : T.open);
     }
 
     menuToggle.addEventListener("click", () => {
@@ -93,12 +107,16 @@ const reveal = "IntersectionObserver" in window && canAnimate
             if (entry.target.hasAttribute("data-cover-motion") && !motionPreference.matches) {
                 entry.target.classList.add("cover-in-view");
             }
-            if (!entry.target.classList.contains("hero-feature")) animateEntry(entry.target, 20);
+            if (!entry.target.classList.contains("hero-feature")) {
+                const parent = entry.target.parentElement;
+                const index = parent && parent.hasAttribute("data-stagger") ? Array.prototype.indexOf.call(parent.children, entry.target) : 0;
+                animateEntry(entry.target, 24, Math.min(index, 6) * 80);
+            }
         }
     }, { threshold: 0.1 })
     : null;
 
-document.querySelectorAll("[data-reveal], [data-cover-motion], .project-card, .service-catalog-item, .section-heading")
+document.querySelectorAll("[data-reveal], [data-cover-motion], .project-card, .service-catalog-item, .section-heading, .skill-card, .service-line, .stat, .process-steps article")
     .forEach(element => reveal?.observe(element));
 
 filterButtons.forEach(button => {
@@ -190,17 +208,17 @@ if (contactForm) {
             return;
         }
 
-        const subject = `Project Inquiry - ${projectType}`;
+        const subject = `${T.subject}${projectType}`;
 
         const body = [
-            `Name: ${name}`,
-            `Email: ${email}`,
-            `Project type: ${projectType}`,
+            `${T.name}: ${name}`,
+            `${T.email}: ${email}`,
+            `${T.type}: ${projectType}`,
             "",
-            "Project details:",
+            `${T.details}:`,
             message,
             "",
-            "Sent from the PortfolioByKirill contact page."
+            T.sent
         ].join("\n");
 
         const mailto = "mailto:itjobfreelancer1@gmail.com" +
@@ -208,8 +226,7 @@ if (contactForm) {
             "&body=" + encodeURIComponent(body);
 
         if (formStatus) {
-            formStatus.textContent =
-                "Your email app should open. Please review and send the prepared message. If nothing opens, use the email address on this page.";
+            formStatus.textContent = T.mail;
         }
 
         window.location.href = mailto;
@@ -227,13 +244,91 @@ if (copyEmailButton) {
             await navigator.clipboard.writeText(email);
 
             if (copyStatus) {
-                copyStatus.textContent = "Email address copied!";
+                copyStatus.textContent = T.copied;
             }
         } catch {
             if (copyStatus) {
                 copyStatus.textContent =
-                    "Copy this address: " + email;
+                    T.copyFail + email;
             }
         }
     });
+}
+
+/* ---- count-up numbers (once, when visible) ---- */
+const counters = document.querySelectorAll("[data-count]");
+if (counters.length && "IntersectionObserver" in window && canAnimate && !motionPreference.matches) {
+    const run = el => {
+        const end = parseInt(el.dataset.count, 10);
+        const suffix = el.dataset.suffix || "";
+        if (!end) return;
+        const duration = 1800;
+        const start = performance.now();
+        el.textContent = "0" + suffix;
+        const tick = now => {
+            const p = Math.min(1, (now - start) / duration);
+            el.textContent = Math.round(end * (1 - Math.pow(1 - p, 4))) + suffix;
+            if (p < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+    };
+    const countObserver = new IntersectionObserver((entries, observer) => {
+        for (const entry of entries) {
+            if (!entry.isIntersecting) continue;
+            observer.unobserve(entry.target);
+            run(entry.target);
+        }
+    }, { threshold: 0.5 });
+    counters.forEach(el => countObserver.observe(el));
+}
+
+/* ---- pointer effects: desktop mouse only, never with reduced motion ---- */
+if (window.matchMedia("(hover: hover) and (pointer: fine)").matches && !motionPreference.matches) {
+    document.querySelectorAll(".project-card").forEach(card => {
+        card.addEventListener("pointermove", event => {
+            const r = card.getBoundingClientRect();
+            const x = (event.clientX - r.left) / r.width - 0.5;
+            const y = (event.clientY - r.top) / r.height - 0.5;
+            card.style.setProperty("--rx", (-y * 5).toFixed(2) + "deg");
+            card.style.setProperty("--ry", (x * 6).toFixed(2) + "deg");
+        }, { passive: true });
+        card.addEventListener("pointerleave", () => {
+            card.style.removeProperty("--rx");
+            card.style.removeProperty("--ry");
+        });
+    });
+
+    document.querySelectorAll(".btn, .nav-hire").forEach(button => {
+        button.addEventListener("pointermove", event => {
+            const r = button.getBoundingClientRect();
+            button.style.setProperty("--mx", ((event.clientX - r.left - r.width / 2) * 0.16).toFixed(1) + "px");
+            button.style.setProperty("--my", ((event.clientY - r.top - r.height / 2) * 0.22).toFixed(1) + "px");
+        }, { passive: true });
+        button.addEventListener("pointerleave", () => {
+            button.style.removeProperty("--mx");
+            button.style.removeProperty("--my");
+        });
+    });
+
+    document.querySelectorAll(".skill-card, .service-line, .stat, .process-steps article").forEach(card => {
+        card.addEventListener("pointermove", event => {
+            const r = card.getBoundingClientRect();
+            card.style.setProperty("--px", (event.clientX - r.left) + "px");
+            card.style.setProperty("--py", (event.clientY - r.top) + "px");
+        }, { passive: true });
+    });
+
+    const glow = document.querySelector(".hero-glow");
+    if (glow) {
+        let glowFrame = 0;
+        window.addEventListener("pointermove", event => {
+            if (glowFrame) return;
+            glowFrame = requestAnimationFrame(() => {
+                glowFrame = 0;
+                const r = glow.getBoundingClientRect();
+                glow.style.setProperty("--sx", (event.clientX - r.left) + "px");
+                glow.style.setProperty("--sy", (event.clientY - r.top) + "px");
+            });
+        }, { passive: true });
+    }
 }
