@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101011">
+    <title>Проекты — Моё портфолио</title>
+    <meta name="description" content="Сайты, креативная разработка, проекты на C#/.NET и приложения с ИИ от Кирилла.">
+    <link rel="canonical" href="https://portfoliobykiril.vercel.app/ru/projects.html">
+    <link rel="alternate" hreflang="en" href="https://portfoliobykiril.vercel.app/projects.html">
+    <link rel="alternate" hreflang="uk" href="https://portfoliobykiril.vercel.app/ua/projects.html">
+    <link rel="alternate" hreflang="ru" href="https://portfoliobykiril.vercel.app/ru/projects.html">
+    <link rel="alternate" hreflang="x-default" href="https://portfoliobykiril.vercel.app/projects.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Моё портфолио">
+    <meta property="og:title" content="Проекты — Моё портфолио">
+    <meta property="og:description" content="Сайты, креативная разработка, проекты на C#/.NET и приложения с ИИ от Кирилла.">
+    <meta property="og:url" content="https://portfoliobykiril.vercel.app/ru/projects.html">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="uk_UA">
+    <meta property="og:image" content="https://portfoliobykiril.vercel.app/images/og-en.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400..800&display=swap">
+    
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23101011'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%238b9cff'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="/style.css">
+    <script src="/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="nav-inner">
+            <a href="/ru/" class="logo" aria-label="Моё портфолио">Моё <span>портфолио</span></a>
+            <nav class="site-nav" id="siteNav" aria-label="Главная навигация">
+                <a href="/ru/">Главная</a>
+                <a href="/ru/projects.html" class="active" aria-current="page">Проекты</a>
+                <a href="/ru/about.html">Обо мне</a>
+                <a href="/ru/services.html">Услуги</a>
+                <a href="/ru/contact.html">Контакты</a>
+                <div class="lang-switch lang-in-menu" role="group" aria-label="Язык"><a href="/projects.html" lang="en" hreflang="en" data-lang="en" aria-label="English (EN)">EN</a><a href="/ua/projects.html" lang="uk" hreflang="uk" data-lang="ua" aria-label="Українська (UA)">UA</a><a href="/ru/projects.html" lang="ru" hreflang="ru" data-lang="ru" aria-label="Русский (RU)" aria-current="true">RU</a></div>
+            </nav>
+            <div class="nav-actions">
+                <div class="lang-switch lang-in-bar" role="group" aria-label="Язык"><a href="/projects.html" lang="en" hreflang="en" data-lang="en" aria-label="English (EN)">EN</a><a href="/ua/projects.html" lang="uk" hreflang="uk" data-lang="ua" aria-label="Українська (UA)">UA</a><a href="/ru/projects.html" lang="ru" hreflang="ru" data-lang="ru" aria-label="Русский (RU)" aria-current="true">RU</a></div>
+                <a class="nav-hire" href="https://t.me/MyscylLopnulll" target="_blank" rel="noopener noreferrer">Telegram <span class="icon-arrow" aria-hidden="true"><span></span></span></a>
+                <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-controls="siteNav" aria-expanded="false"><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+    <main id="main">
+        <section class="page-hero site-container">
+            <h1 class="page-title">Мои <span class="dimmed">работы.</span></h1>
+            <div class="page-intro"><p>Сайты, интерактивные проекты и десктопные приложения.</p></div>
+        </section>
+
+        <section class="section site-container section-tight" aria-label="Архив проектов">
+            <div class="filter-bar" role="group" aria-label="Фильтр проектов">
+                <button class="filter-btn active" type="button" aria-controls="projectArchive" data-filter="all" aria-pressed="true">Все проекты</button>
+                <button class="filter-btn" type="button" aria-controls="projectArchive" data-filter="web" aria-pressed="false">Сайты</button>
+                <button class="filter-btn" type="button" aria-controls="projectArchive" data-filter="apps" aria-pressed="false">Приложения &amp; бэкенд</button>
+                <button class="filter-btn" type="button" aria-controls="projectArchive" data-filter="ai" aria-pressed="false">Боты &amp; ИИ</button>
+            </div>
+
+            <div class="project-grid" id="projectArchive">
+                <article class="project-card project-wide" data-category="web" id="oriel-watch">
+                    <a class="preview-link project-cover" href="https://valdorwatches.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт Valdor"><img src="/images/projects/valdor.webp" alt="Главная страница Valdor с 3D-моделью Calibre 01" width="1600" height="834" loading="lazy" decoding="async"><span class="preview-overlay">СМОТРЕТЬ ОНЛАЙН <span class="icon-arrow" aria-hidden="true"><span></span></span></span></a>
+                    <div class="project-details">
+                        <div><span class="project-tag">JAVASCRIPT / THREE.JS / WEBGL</span><h3>Valdor</h3><p>Интерактивная витрина вымышленной коллекции часов. Листайте, чтобы увидеть, как разбирается Calibre 01, рассмотрите его компоненты и настройте отделку и ремешок.</p><a class="project-extra-link" href="https://valdorwatches.netlify.app/" target="_blank" rel="noopener noreferrer">Открыть сайт <span class="icon-arrow" aria-hidden="true"><span></span></span></a></div>
+                        <a class="round-arrow" href="https://valdorwatches.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт Valdor"><span class="icon-arrow" aria-hidden="true"><span></span></span></a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web" id="spaceedu">
+                    <a class="preview-link project-cover" href="https://space-eduu.netlify.app" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт SpaceEdu"><img src="/images/projects/spaceedu.webp" alt="Скриншот сайта SpaceEdu" width="1280" height="664" loading="lazy" decoding="async"><span class="preview-overlay">СМОТРЕТЬ ОНЛАЙН <span class="icon-arrow" aria-hidden="true"><span></span></span></span></a>
+                    <div class="project-details">
+                        <div><span class="project-tag">HTML / CSS / JAVASCRIPT / CANVAS</span><h3>SpaceEdu</h3><p>Кинематографичная концепция космического образования с переключением между Землёй, Венерой и Марсом, интерактивной орбитальной симуляцией, сравнением планет и викториной.</p><a class="project-extra-link" href="https://space-eduu.netlify.app" target="_blank" rel="noopener noreferrer">Открыть сайт <span class="icon-arrow" aria-hidden="true"><span></span></span></a></div>
+                        <a class="round-arrow" href="https://space-eduu.netlify.app" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт SpaceEdu"><span class="icon-arrow" aria-hidden="true"><span></span></span></a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web" id="tensile">
+                    <a class="preview-link project-cover" href="https://tensilefitness.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт Tensile Fitness"><img src="/images/projects/tensile-fitness.webp" alt="Главная страница Tensile Fitness с геометрическим 3D-экраном и заголовком Lift heavy. Stay sharp." width="1280" height="666" loading="lazy" decoding="async"><span class="preview-overlay">ИССЛЕДОВАТЬ <span class="icon-arrow" aria-hidden="true"><span></span></span></span></a>
+                    <div class="project-details">
+                        <div><span class="project-tag">HTML / CSS / JAVASCRIPT / THREE.JS</span><h3>Tensile Fitness</h3><p>Интерактивная концепция сайта спортзала с 3D-сценой на главном экране, занятиями, расписанием, тренерами, тарифами и анимированными переходами между страницами.</p><a class="project-extra-link" href="https://tensilefitness.netlify.app/" target="_blank" rel="noopener noreferrer">Открыть сайт <span class="icon-arrow" aria-hidden="true"><span></span></span></a></div>
+                        <a class="round-arrow" href="https://tensilefitness.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт Tensile Fitness"><span class="icon-arrow" aria-hidden="true"><span></span></span></a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web" id="flowers">
+                    <div class="preview-link live-cover"><iframe src="https://interactiveflowershop.netlify.app/" title="Предварительный просмотр главной страницы Flower Studio" loading="lazy" sandbox="allow-scripts allow-same-origin" tabindex="-1" aria-hidden="true"></iframe><a class="live-cover-link" href="https://interactiveflowershop.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт Flower Studio"><span class="preview-overlay">ИССЛЕДОВАТЬ <span class="icon-arrow" aria-hidden="true"><span></span></span></span></a></div>
+                    <div class="project-details">
+                        <div><span class="project-tag">HTML / CSS / JAVASCRIPT / MULTI-PAGE</span><h3>Flower Studio</h3><p>Англоязычный сайт флориста с букетной каруселью, которую можно перетаскивать, анимированной мозаикой фото и отдельными страницами для букетов, поводов, истории студии, галереи и визита в магазин.</p><a class="project-extra-link" href="https://interactiveflowershop.netlify.app/" target="_blank" rel="noopener noreferrer">Открыть сайт <span class="icon-arrow" aria-hidden="true"><span></span></span></a></div>
+                        <a class="round-arrow" href="https://interactiveflowershop.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт Flower Studio"><span class="icon-arrow" aria-hidden="true"><span></span></span></a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web" id="flower-boutique">
+                    <a class="preview-link project-cover" href="https://flowersitedemo.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт Flower Boutique"><img src="/images/projects/flower-boutique.png" alt="Скриншот болгарского сайта Flower Boutique" width="1919" height="989" loading="lazy" decoding="async"><span class="preview-overlay">СМОТРЕТЬ ОНЛАЙН <span class="icon-arrow" aria-hidden="true"><span></span></span></span></a>
+                    <div class="project-details">
+                        <div><span class="project-tag">HTML / CSS / JAVASCRIPT / LANDING PAGE</span><h3>Flower Boutique</h3><p>Болгароязычная концепция флориста с нежной кремово-зелёной палитрой, главным экраном с арочным букетом, коллекциями цветов и разделами по поводам. Отдельный дизайн, отличный от англоязычного Flower Studio.</p><a class="project-extra-link" href="https://flowersitedemo.netlify.app/" target="_blank" rel="noopener noreferrer">Открыть сайт <span class="icon-arrow" aria-hidden="true"><span></span></span></a></div>
+                        <a class="round-arrow" href="https://flowersitedemo.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт Flower Boutique"><span class="icon-arrow" aria-hidden="true"><span></span></span></a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web" id="coffee">
+                    <div class="preview-link live-cover"><iframe src="https://coffeesitedemo.netlify.app/" title="Предварительный просмотр главной страницы Coffee Studio" loading="lazy" sandbox="allow-scripts allow-same-origin" tabindex="-1" aria-hidden="true"></iframe><a class="live-cover-link" href="https://coffeesitedemo.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт Coffee Studio"><span class="preview-overlay">ИССЛЕДОВАТЬ <span class="icon-arrow" aria-hidden="true"><span></span></span></span></a></div>
+                    <div class="project-details">
+                        <div><span class="project-tag">HTML / CSS / JAVASCRIPT / MULTI-PAGE</span><h3>Coffee Studio</h3><p>Современный сайт кофейни с тёплыми цветами, подачей меню, фотосекциями и адаптивным макетом для мобильных.</p><a class="project-extra-link" href="https://coffeesitedemo.netlify.app/" target="_blank" rel="noopener noreferrer">Открыть сайт <span class="icon-arrow" aria-hidden="true"><span></span></span></a></div>
+                        <a class="round-arrow" href="https://coffeesitedemo.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт Coffee Studio"><span class="icon-arrow" aria-hidden="true"><span></span></span></a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web" id="coffee-3d">
+                    <a class="preview-link project-cover" href="https://coffee3danimationsite.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт Coffee 3D"><img src="/images/projects/coffee-3d.webp" alt="Главная страница Forma Coffee 3D с кофейным зерном и переключателями этапов заваривания" width="1280" height="667" loading="lazy" decoding="async"><span class="preview-overlay">ИССЛЕДОВАТЬ <span class="icon-arrow" aria-hidden="true"><span></span></span></span></a>
+                    <div class="project-details">
+                        <div><span class="project-tag">САЙТ / 3D-АНИМАЦИЯ</span><h3>Coffee 3D</h3><p>Сайт на тему кофе с 3D-анимацией на главной странице.</p><a class="project-extra-link" href="https://coffee3danimationsite.netlify.app/" target="_blank" rel="noopener noreferrer">Открыть сайт <span class="icon-arrow" aria-hidden="true"><span></span></span></a></div>
+                        <a class="round-arrow" href="https://coffee3danimationsite.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт Coffee 3D"><span class="icon-arrow" aria-hidden="true"><span></span></span></a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web" id="kv-freight">
+                    <a class="preview-link project-cover" href="https://kv-freight.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт KV Freight Group"><img src="/images/projects/kv-freight.webp" alt="Скриншот сайта KV Freight Group" width="1280" height="660" loading="lazy" decoding="async"><span class="preview-overlay">СМОТРЕТЬ ОНЛАЙН <span class="icon-arrow" aria-hidden="true"><span></span></span></span></a>
+                    <div class="project-details">
+                        <div><span class="project-tag">HTML / CSS / JAVASCRIPT / MULTI-PAGE</span><h3>KV Freight Group</h3><p>Концепция сайта грузоперевозок и логистики: автомобильные, авиа-, морские и проектные грузы, сторителлинг с прокруткой и демо отслеживания отправлений.</p><a class="project-extra-link" href="https://kv-freight.netlify.app/" target="_blank" rel="noopener noreferrer">Открыть сайт <span class="icon-arrow" aria-hidden="true"><span></span></span></a></div>
+                        <a class="round-arrow" href="https://kv-freight.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт KV Freight Group"><span class="icon-arrow" aria-hidden="true"><span></span></span></a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web" id="nexloop">
+                    <a class="preview-link project-cover" href="https://assasproject.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт NEXLOOP"><img src="/images/projects/nexloop.webp" alt="Скриншот сайта NEXLOOP" width="1280" height="665" loading="lazy" decoding="async"><span class="preview-overlay">СМОТРЕТЬ ОНЛАЙН <span class="icon-arrow" aria-hidden="true"><span></span></span></span></a>
+                    <div class="project-details">
+                        <div><span class="project-tag">HTML / CSS / JAVASCRIPT / UI ANIMATION</span><h3>NEXLOOP</h3><p>Концепция SaaS-лендинга для продуктивности с предпросмотром продукта в виде панели, интерактивными деталями интерфейса, разделами функций и понятными тарифами.</p><a class="project-extra-link" href="https://assasproject.netlify.app/" target="_blank" rel="noopener noreferrer">Открыть сайт <span class="icon-arrow" aria-hidden="true"><span></span></span></a></div>
+                        <a class="round-arrow" href="https://assasproject.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт NEXLOOP"><span class="icon-arrow" aria-hidden="true"><span></span></span></a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web" id="grooming">
+                    <a class="preview-link project-cover" href="https://groomingstudio23.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт Grooming Studio 23"><img src="/images/projects/grooming.png" alt="Скриншот сайта Grooming Studio 23" width="1919" height="993" loading="lazy" decoding="async"><span class="preview-overlay">СМОТРЕТЬ ОНЛАЙН <span class="icon-arrow" aria-hidden="true"><span></span></span></span></a>
+                    <div class="project-details">
+                        <div><span class="project-tag">HTML / CSS / JAVASCRIPT / MULTI-PAGE</span><h3>Grooming Studio 23</h3><p>Игривая болгароязычная концепция сайта груминга для животных со страницами услуг, галереей с фильтрами и помощником для подготовки и копирования запроса на запись.</p><a class="project-extra-link" href="https://groomingstudio23.netlify.app/" target="_blank" rel="noopener noreferrer">Открыть сайт <span class="icon-arrow" aria-hidden="true"><span></span></span></a></div>
+                        <a class="round-arrow" href="https://groomingstudio23.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт Grooming Studio 23"><span class="icon-arrow" aria-hidden="true"><span></span></span></a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web" id="alibaba">
+                    <a class="preview-link project-cover" href="https://alibabaservices.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт Ali Baba Auto Service"><img src="/images/projects/alibaba.png" alt="Скриншот сайта Ali Baba Auto Service" width="1918" height="993" loading="lazy" decoding="async"><span class="preview-overlay">СМОТРЕТЬ ОНЛАЙН <span class="icon-arrow" aria-hidden="true"><span></span></span></span></a>
+                    <div class="project-details">
+                        <div><span class="project-tag">HTML / CSS / JAVASCRIPT / INTERACTIVE UI</span><h3>Ali Baba Auto Service</h3><p>Болгароязычная концепция сайта автосервиса в Варне: интерактивная презентация авто, информация о шиномонтаже и понятные контакты.</p><a class="project-extra-link" href="https://alibabaservices.netlify.app/" target="_blank" rel="noopener noreferrer">Открыть сайт <span class="icon-arrow" aria-hidden="true"><span></span></span></a></div>
+                        <a class="round-arrow" href="https://alibabaservices.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт Ali Baba Auto Service"><span class="icon-arrow" aria-hidden="true"><span></span></span></a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web" id="fernhollow">
+                    <div class="preview-link project-cover"><img src="/images/projects/fernhollow.png" alt="Скриншот сайта Fernhollow" width="1919" height="996" loading="lazy" decoding="async"><span class="preview-overlay">ВИЗУАЛЬНАЯ КОНЦЕПЦИЯ</span></div>
+                    <div class="project-details">
+                        <div><span class="project-tag">FLOWER STUDIO / КРЕАТИВНЫЙ ВЕБ-ДИЗАЙН</span><h3>Fernhollow</h3><p>Концепция сайта флористической студии с тёмным цветочным пейзажем, выразительной редакционной типографикой и визуальной идентичностью, вдохновлённой природой. Выразительная подача коллекции, истории студии и заметок с поля.</p></div>
+                        
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web" id="developer-portfolio">
+                    <a class="preview-link project-cover" href="https://myportfoliositebykirill.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт Developer Portfolio"><img src="/images/projects/developer-portfolio.webp" alt="Скриншот главной страницы Developer Portfolio" width="1440" height="750" loading="lazy" decoding="async"><span class="preview-overlay">СМОТРЕТЬ ОНЛАЙН <span class="icon-arrow" aria-hidden="true"><span></span></span></span></a>
+                    <div class="project-details">
+                        <div><span class="project-tag">HTML / CSS / JAVASCRIPT / MULTI-PAGE</span><h3>Портфолио разработчика</h3><p>Альтернативное персональное портфолио с неоновой визуальной идентичностью, поиском проектов и фильтрами по категориям, а также отдельными страницами «Обо мне», «Услуги» и «Контакты».</p><a class="project-extra-link" href="https://myportfoliositebykirill.netlify.app/" target="_blank" rel="noopener noreferrer">Открыть сайт <span class="icon-arrow" aria-hidden="true"><span></span></span></a></div>
+                        <a class="round-arrow" href="https://myportfoliositebykirill.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Открыть сайт Developer Portfolio"><span class="icon-arrow" aria-hidden="true"><span></span></span></a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="apps" id="showcase-studio">
+                    <a class="preview-link project-cover" href="https://github.com/FreelanceByKyryl/FlowWEB" target="_blank" rel="noopener noreferrer" aria-label="Посмотреть исходный код Showcase Studio"><img src="/images/projects/flowweb.webp" alt="Интерфейс захвата Showcase Studio с предпросмотром сайта-портфолио" width="1440" height="750" loading="lazy" decoding="async"><span class="preview-overlay">СМОТРЕТЬ НА GITHUB <span class="icon-arrow" aria-hidden="true"><span></span></span></span></a>
+                    <div class="project-details">
+                        <div><span class="project-tag">ELECTRON / PLAYWRIGHT / FFMPEG</span><h3>Showcase Studio</h3><p>Десктопное приложение, которое снимает сайты, добавляет моки устройств, записывает видео прокрутки и пакетно экспортирует материалы для портфолио.</p><a class="project-extra-link" href="https://github.com/FreelanceByKyryl/FlowWEB" target="_blank" rel="noopener noreferrer">Посмотреть исходный код <span class="icon-arrow" aria-hidden="true"><span></span></span></a></div>
+                        <a class="round-arrow" href="https://github.com/FreelanceByKyryl/FlowWEB" target="_blank" rel="noopener noreferrer" aria-label="Посмотреть исходный код Showcase Studio"><span class="icon-arrow" aria-hidden="true"><span></span></span></a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="apps" id="mousecharge">
+                    <a class="preview-link project-cover app-icon-cover" href="https://github.com/FreelanceByKyryl/mousebattery" target="_blank" rel="noopener noreferrer" aria-label="Посмотреть исходный код MouseCharge"><img src="/images/projects/mouse-charge.svg" alt="Иконка приложения MouseCharge" width="256" height="256" loading="lazy" decoding="async"><span class="preview-overlay">СМОТРЕТЬ НА GITHUB <span class="icon-arrow" aria-hidden="true"><span></span></span></span></a>
+                    <div class="project-details">
+                        <div><span class="project-tag">C# / .NET 8 / WPF</span><h3>MouseCharge</h3><p>Утилита для трея Windows, показывающая уровень заряда совместимой беспроводной мыши, с уведомлениями о низком заряде и диагностикой устройства.</p><a class="project-extra-link" href="https://github.com/FreelanceByKyryl/mousebattery" target="_blank" rel="noopener noreferrer">Посмотреть исходный код <span class="icon-arrow" aria-hidden="true"><span></span></span></a></div>
+                        <a class="round-arrow" href="https://github.com/FreelanceByKyryl/mousebattery" target="_blank" rel="noopener noreferrer" aria-label="Посмотреть исходный код MouseCharge"><span class="icon-arrow" aria-hidden="true"><span></span></span></a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="ai apps" id="jarvis">
+                    <div class="concept-preview concept-jarvis"><div class="concept-top"><span>JARVIS / ПЕРСОНАЛЬНАЯ ВЕРСИЯ</span><span>ИИ-АССИСТЕНТ</span></div><div class="jarvis-ring"><div class="jarvis-ring-inner"><span>J</span></div></div><div class="concept-bottom"><span>ГОЛОСОВОЙ ПРОЕКТ</span><span>01 / ИИ</span></div></div>
+                    <div class="project-details">
+                        <div><span class="project-tag">ПЕРСОНАЛЬНЫЙ ПРОЕКТ / АССИСТЕНТ</span><h3>JARVIS Personal</h3><p>Проект десктопного голосового ассистента: команды, взаимодействие с ИИ и собственное поведение ассистента.</p><a class="project-extra-link" href="https://github.com/FreelanceByKyryl/JARVIS-Personal-Edition" target="_blank" rel="noopener noreferrer">Посмотреть исходный код <span class="icon-arrow" aria-hidden="true"><span></span></span></a></div>
+                        
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="ai apps" id="telegram">
+                    <div class="concept-preview concept-telegram"><div class="concept-top"><span>C# / TELEGRAM BOT API</span><span>GEMINI AI</span></div><div class="telegram-symbol">✳</div><div class="telegram-bubble">ЧЕМ Я МОГУ ПОМОЧЬ СЕГОДНЯ?<span class="bubble-indicator"></span></div><div class="concept-bottom"><span>УМНАЯ АВТОМАТИЗАЦИЯ</span><span>02 / ИИ</span></div></div>
+                    <div class="project-details">
+                        <div><span class="project-tag">C# / GEMINI API / TELEGRAM</span><h3>Telegram-бот с ИИ</h3><p>Telegram-бот на основе ИИ с настраиваемым поведением, диалогами, командами и интеграцией API.</p></div>
+                        
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="apps" id="workoutjournal">
+                    <div class="concept-preview concept-workout"><div class="concept-top"><span>ASP.NET CORE MVC</span><span>ОТСЛЕЖИВАНИЕ ТРЕНИРОВОК</span></div><div class="dashboard-mini"><div class="dashboard-heading">ОБЗОР ТРЕНИРОВОК <span>● АКТИВНО</span></div><div class="dashboard-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="dashboard-dates"><span>ПН</span><span>ВТ</span><span>СР</span><span>ЧТ</span><span>ПТ</span><span>СБ</span><span>ВС</span></div></div><div class="concept-bottom"><span>ВЕБ-ПРИЛОЖЕНИЕ НА БАЗЕ ДАННЫХ</span><span>03 / БЭКЕНД</span></div></div>
+                    <div class="project-details">
+                        <div><span class="project-tag">C# / MVC / ENTITY FRAMEWORK</span><h3>Workout Journal</h3><p>Веб-приложение для отслеживания тренировок с информацией об упражнениях, статусами тренировок, операциями с базой данных и представлением прогресса.</p></div>
+                        
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="apps" id="homies">
+                    <div class="concept-preview concept-homies"><div class="concept-top"><span>ASP.NET CORE MVC</span><span>ПРИЛОЖЕНИЕ С БАЗОЙ ДАННЫХ</span></div><div class="homies-display"><span class="homies-icon">✦</span><strong>HOMIES</strong><small>СОБЫТИЯ / СООБЩЕСТВО / СВЯЗЬ</small></div><div class="concept-bottom"><span>УПРАВЛЕНИЕ СОБЫТИЯМИ</span><span>04 / БЭКЕНД</span></div></div>
+                    <div class="project-details">
+                        <div><span class="project-tag">C# / IDENTITY / EF CORE</span><h3>Homies</h3><p>ASP.NET MVC-приложение событий с аутентификацией, созданием, присоединением и редактированием событий и реляционными данными.</p></div>
+                        
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="web" id="discord">
+                    <a class="preview-link project-cover" href="https://github.com/MuscuLopnul/Bio---Discord" target="_blank" rel="noopener noreferrer" aria-label="Посмотреть исходный код Discord Bio"><img src="/images/projects/discord.png" alt="Скриншот сайта Discord Bio" width="1919" height="994" loading="lazy" decoding="async"><span class="preview-overlay">СМОТРЕТЬ НА GITHUB <span class="icon-arrow" aria-hidden="true"><span></span></span></span></a>
+                    <div class="project-details">
+                        <div><span class="project-tag">ФРОНТЕНД / ПЕРСОНАЛЬНЫЙ ДИЗАЙН</span><h3>Discord Bio</h3><p>Собственный персональный сайт-профиль, вдохновлённый соцсетевыми био, с индивидуальным макетом и визуальными эффектами.</p><a class="project-extra-link" href="https://github.com/MuscuLopnul/Bio---Discord" target="_blank" rel="noopener noreferrer">Посмотреть исходный код <span class="icon-arrow" aria-hidden="true"><span></span></span></a></div>
+                        <a class="round-arrow" href="https://github.com/MuscuLopnul/Bio---Discord" target="_blank" rel="noopener noreferrer" aria-label="Посмотреть исходный код Discord Bio"><span class="icon-arrow" aria-hidden="true"><span></span></span></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact-banner">
+            <div class="site-container">
+                <h2>Есть проект<br><span>на примете?</span></h2>
+                <div class="banner-bottom"><p>Напишите мне — макет бесплатный.</p><a class="btn btn-dark" href="https://t.me/MyscylLopnulll" target="_blank" rel="noopener noreferrer">Написать в Telegram <span class="icon-arrow" aria-hidden="true"><span></span></span></a></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-container footer-inner">
+            <div><a href="/ru/" class="logo" aria-label="Моё портфолио">Моё <span>портфолио</span></a><p>Независимый веб-разработчик · Одесса, Украина</p><p>Работаю удалённо с клиентами по всему миру · английский, украинский, русский</p></div>
+            <nav class="footer-nav" aria-label="Навигация внизу страницы">
+                <a href="/ru/projects.html">Проекты</a>
+                <a href="/ru/about.html">Обо мне</a>
+                <a href="/ru/services.html">Услуги</a>
+                <a href="/ru/contact.html">Контакты</a>
+            </nav>
+            <nav class="footer-nav footer-socials" aria-label="Соцсети">
+                <a href="https://github.com/FreelanceByKyryl" target="_blank" rel="noopener noreferrer">GitHub <span class="icon-arrow" aria-hidden="true"><span></span></span></a>
+                <a href="https://t.me/MyscylLopnulll" target="_blank" rel="noopener noreferrer">Telegram <span class="icon-arrow" aria-hidden="true"><span></span></span></a>
+                <a href="https://www.instagram.com/kvaaaasssssssss/" target="_blank" rel="noopener noreferrer">Instagram <span class="icon-arrow" aria-hidden="true"><span></span></span></a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
