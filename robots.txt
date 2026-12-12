@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://portfoliobykiril.vercel.app/sitemap.xml
+Sitemap: https://kirillsportfolio.netlify.app/sitemap.xml
